@@ -6,14 +6,27 @@ Please follow the instructions in the [README](https://github.com/PackageFactory
 
 ## Overall folder structure
 
-The JS frontend of this code resides in `[Resources/Private/JavaScript](https://github.com/PackageFactory/PackageFactory.Guevara/tree/master/Resources/Private/JavaScript)`
+The JS frontend of this code resides in [Resources/Private/JavaScript](https://github.com/PackageFactory/PackageFactory.Guevara/tree/master/Resources/Private/JavaScript).
 
-* Layering
-  * Guest
-  * API
-    * Contains "FlowQuery" basics.
-  * Host
-  * (Shared) -- avoid if possible (Deprecated)
+As this package uses a *Guest iFrame* for rendering the actual website, we have two JS contexts which communicate with each other. The "outer frame" which contains the Neos UI is called *host*, while the iFrame containing the website is called the *guest*.
+
+This structure is reflected in the sub-folder/package structure:
+
+* `Host`: the main application of Neos.
+  * This is the React.JS/Redux application.
+* `Guest`: the connector running inside the guest frame.
+* `API`: TODO: explain
+  * TODO: where is the API available and connected?
+* `Login`: The login screen. Currently not used.
+* `Shared`: helper functions which are necessary both inside the guest and the host.
+  * Should not contain state!
+  * We try to get rid of these functions!
+
+TODO: explain how the guest and the host frame communicate.
+
+## Our Style of Writing React.js
+
+TODO
 
 * React Style
   * stateless functional components
@@ -21,6 +34,10 @@ The JS frontend of this code resides in `[Resources/Private/JavaScript](https://
   * currently Immutable.js not included; but important in the longer run.
 * Redux-Saga (how it is used)
 
+## Testing
 
-* Testing
-* Functional Programming Basics
+TODO
+
+## Functional Programming Basics
+
+TODO
