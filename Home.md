@@ -1,9 +1,13 @@
 Welcome to the PackageFactory.Guevara wiki! This page hosts *developer documentation* and conventions.
 
-* TODO: Getting started / example setup.
+## Getting Started
 
+Please follow the instructions in the [README](https://github.com/PackageFactory/PackageFactory.Guevara/blob/master/README.md#installation) for getting started! This documentation is mainly for developers of this package.
 
-* Overall folder structure
+## Overall folder structure
+
+The JS frontend of this code resides in `[Resources/Private/JavaScript](https://github.com/PackageFactory/PackageFactory.Guevara/tree/master/Resources/Private/JavaScript)`
+
 * Layering
   * Guest
   * API
