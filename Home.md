@@ -45,3 +45,12 @@ TODO
 ## Functional Programming Basics
 
 TODO
+
+ 
+
+
+## Glossary
+
+* Node
+* StoredNode
+* StoredNodeType / NodeType
