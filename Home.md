@@ -38,6 +38,10 @@ TODO
 
 TODO
 
+## Redux State Structure
+
+TODO
+
 ## Functional Programming Basics
 
 TODO
