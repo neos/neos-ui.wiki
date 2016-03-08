@@ -15,7 +15,7 @@ This structure is reflected in the sub-folder/package structure:
 * `Host`: the main application of Neos.
   * This is the React.JS/Redux application.
 * `Guest`: the connector running inside the guest frame.
-* `API`: TODO: explain
+* `API`: the draft for the soon to be separated Neos JS API which handles the communication with the server instance.
   * The API is bootstrapped in the root of the Host application, since it relies on the `csrfToken` of the logged in user.
 * `Login`: The login screen. Currently not used.
 * `Shared`: helper functions which are necessary both inside the guest and the host.
