@@ -24,12 +24,13 @@ This structure is reflected in the sub-folder/package structure:
 
 TODO: explain how the guest and the host frame communicate.
 
-## Our Style of Writing React.js
+## Our Style of Writing React.js components
+We embrace the usage of stateless components as much as possible with the relatively new [functional stateless components](https://medium.com/@joshblack/stateless-components-in-react-0-14-f9798f8b992d#.yq46iaguq) from React which where introduced in v0.14. In our containers we use the ES2015 class syntax, combined with the `react-redux` `@connect` decorator. The combination of both increases the separation of rendering and glue-code for the state.
 
-TODO
+## State and redux
+We use redux for managing our state, and as described before ban state from our react components. We also incorporate a bunch of packages like `redux-actions` for reducing the code you need to write for creating actions, `redux-saga` for managing complex and asynchronous actions and action groups, so called `sagas`.
 
-* React Style
-  * stateless functional components
+We use `plow.js` which enforces immutable data and includes a bunch of helper functions for working with nested state structures. This library can optionally return, and we use it pretty much everywhere, curried functions. If you dont know what a curry function is, you should read this nice interactive tutorial on [functional programming](http://reactivex.io/learnrx/).
 * especially plow.js
   * currently Immutable.js not included; but important in the longer run.
 * Redux-Saga (how it is used)
