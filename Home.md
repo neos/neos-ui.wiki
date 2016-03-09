@@ -50,6 +50,8 @@ If you don't know what a curry function is, you should read this nice interactiv
 ## Testing
 We strive to a full coverage of the code base, not only by using unit, but also end to end tests before each release. Unit tests are executed by [karma](karma-runner.github.io), results are asserted by [chai](chaijs.com/api/bdd/) and you can mock / spy using [sinon](http://sinonjs.org/).
 
+Adding unit tests is fairly simple, just create a file ending with `.spec.js` on the same folder level of your module you want to test, and it will automatically be executed by karma on the next run. Executing just one certain test is possible, just append an `.only` at the beginning of your `it`or `describe` block. F.e. instead of `describe('my component', ...)` you need to write `describe.only('my component', ...)` and chai will only assert this block and all of it's children.
+
 What makes a unit test good? It should the main specification, and thus be easy to understand. Your code and unit tests should also cover cases of misuse, f.e. if you expose a method `addTodo` and the method requires the first argument to be an object, and a developer or maybe even the API passes an array by accident instead, you should add a type check against the argument and throw an error in case of a miss use. 
 
 ## Redux State Structure
