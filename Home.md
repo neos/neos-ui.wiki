@@ -60,10 +60,11 @@ import myModule from './index.js';
 describe('"host.redux.ui.myModule" ', () => {
     // Either your "it()" or nested "describe()" blocks.
 });
-
 ```
 
-What makes a unit test good? It should the main specification, and thus be easy to understand. Your code and unit tests should also cover cases of misuse, f.e. if you expose a method `addTodo` and the method requires the first argument to be an object, and a developer or maybe even the API passes an array by accident instead, you should add a type check against the argument and throw an error in case of a miss use. 
+What makes a unit test good? It should the main specification of your module, and thus be easy to understand. Your code and unit tests should also cover cases of misuse, f.e. if you expose a method `addTodo` and the method requires the first argument to be an object, and a developer or maybe even the API passes an array by accident instead, you should add a type check against the argument and throw an error in case of a miss use. 
+
+Karma will generate unit test metrics after each run which are located in `Coverage/`. If you are unsure about the completeness or quality of your test, you should open the generated reports index.html file and find your target module and watch for uncovered branches or conditions.
 
 ## Redux State Structure
 
