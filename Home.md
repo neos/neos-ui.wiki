@@ -67,8 +67,14 @@ What makes a unit test good? It should the main specification of your module, an
 Karma will generate unit test metrics after each run which are located in `Coverage/`. If you are unsure about the completeness or quality of your test, you should open the generated reports index.html file and find your target module and watch for uncovered branches or conditions.
 
 ## Redux State Structure
+The state is divided into "categories" to differentiate and decouple it. 
 
-TODO
+* `Changes`: Actions and reducers which are responsible of reflecting the changes the user has made locally.
+* `CR`: Actions and reducers for the content repository.
+* `Sagas`: All sagas for the application. You will find a reflection of the order structure in here as well.
+* `System`: Currently just some dummy actions, this will hold system or general app related logic and state.
+* `UI`: Actions and reducers for UI related logic and state.
+* `User`: Actions and reducers for user related logic and state.
 
 ## Functional Programming Basics
 
