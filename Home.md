@@ -33,13 +33,13 @@ We use [redux](http://redux.js.org/) to manage our state, and as described befor
 Sagas are our main pillar of complex, asynchronous, conditional action sequences. For example, in case of the page tree we need to cover sequences like the following example:
 1. UI toggle page tree item
 2. Check if the children are already loaded
-8. In case the items are already present in the state, just toggle the sub tree.
-3. If not, load them
-4. Display the loading icon in the UI
-5. As soon as the data got successfully loaded, append them to the store
-6. If added to the store, hide the loading icon
-7. In case the loading of the data failed, display the error icon
-8. Finish it all by toggling the sub tree.
+3. In case the items are already present in the state, just toggle the sub tree.
+4. If not, load them
+5. Display the loading icon in the UI
+6. As soon as the data got successfully loaded, append them to the store
+7. If added to the store, hide the loading icon
+8. In case the loading of the data failed, display the error icon
+9. Finish it all by toggling the sub tree.
 
 You see, this is a lot of conditional logic, which is also asynchronous since we need to fetch data from the server. For this purpose we use Sagas, which rely on [generators](https://davidwalsh.name/es6-generators) and include all of the above statements.
 
