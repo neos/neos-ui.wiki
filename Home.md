@@ -52,6 +52,17 @@ We strive to a full coverage of the code base, not only by using unit, but also 
 
 Adding unit tests is fairly simple, just create a file ending with `.spec.js` on the same folder level of your module you want to test, and it will automatically be executed by karma on the next run. Executing just one certain test is possible, just append an `.only` at the beginning of your `it`or `describe` block. F.e. instead of `describe('my component', ...)` you need to write `describe.only('my component', ...)` and chai will only assert this block and all of it's children.
 
+We also have a convention regarding naming the most outer `describe` block. To make debugging easier in case of a failed test, we add the location of the test to the name of the outer `describe` block. For example if your test is located in `Host/Redux/UI/myModule/` you should begin the test with a wrapping describe block 
+
+```
+import myModule from './index.js';
+
+describe('"host.redux.ui.myModule" ', () => {
+    // Either your "it()" or nested "describe()" blocks.
+});
+
+```
+
 What makes a unit test good? It should the main specification, and thus be easy to understand. Your code and unit tests should also cover cases of misuse, f.e. if you expose a method `addTodo` and the method requires the first argument to be an object, and a developer or maybe even the API passes an array by accident instead, you should add a type check against the argument and throw an error in case of a miss use. 
 
 ## Redux State Structure
