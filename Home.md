@@ -28,12 +28,24 @@ TODO: explain how the guest and the host frame communicate.
 We embrace the usage of stateless components as much as possible with the relatively new [functional stateless components](https://medium.com/@joshblack/stateless-components-in-react-0-14-f9798f8b992d#.yq46iaguq) from React which where introduced in v0.14. In our containers we use the ES2015 class syntax, combined with the `react-redux` `@connect` decorator. The combination of both increases the separation of rendering and glue-code for the state.
 
 ## State and redux
-We use redux for managing our state, and as described before ban state from our react components. We also incorporate a bunch of packages like `redux-actions` for reducing the code you need to write for creating actions, `redux-saga` for managing complex and asynchronous actions and action groups, so called `sagas`.
+We use [redux](http://redux.js.org/) to manage our state, and as described before we ban state from our react components. We also incorporate a bunch of packages like `redux-actions` for reducing the code you need to write for creating actions, `redux-saga` for managing complex and asynchronous actions and action collections, so called `sagas`. 
 
-We use `plow.js` which enforces immutable data and includes a bunch of helper functions for working with nested state structures. This library can optionally return, and we use it pretty much everywhere, curried functions. If you dont know what a curry function is, you should read this nice interactive tutorial on [functional programming](http://reactivex.io/learnrx/).
-* especially plow.js
-  * currently Immutable.js not included; but important in the longer run.
-* Redux-Saga (how it is used)
+Sagas are our main pillar of complex, asynchronous, conditional action sequences. For example, in case of the page tree we need to cover sequences like the following example:
+1. UI toggle page tree item
+2. Check if the children are already loaded
+8. In case the items are already present in the state, just toggle the sub tree.
+3. If not, load them
+4. Display the loading icon in the UI
+5. As soon as the data got successfully loaded, append them to the store
+6. If added to the store, hide the loading icon
+7. In case the loading of the data failed, display the error icon
+8. Finish it all by toggling the sub tree.
+
+You see, this is a lot of conditional logic, which is also asynchronous since we need to fetch data from the server. For this purpose we use Sagas, which rely on [generators](https://davidwalsh.name/es6-generators) and include all of the above statements.
+
+In our reducers we use `plow.js` which enforces immutable data and includes a bunch of helper functions for working with nested object structures. This library can optionally return, and we use it pretty much everywhere, curried functions. 
+
+If you don't know what a curry function is, you should read this nice interactive tutorial on [functional programming](http://reactivex.io/learnrx/). In the longer run we will also re-add [immutable.js](https://facebook.github.io/immutable-js/) again.
 
 ## Testing
 
