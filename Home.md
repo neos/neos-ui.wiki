@@ -48,8 +48,9 @@ In our reducers we use `plow.js` which enforces immutable data and includes a bu
 If you don't know what a curry function is, you should read this nice interactive tutorial on [functional programming](http://reactivex.io/learnrx/). In the longer run we will also re-add [immutable.js](https://facebook.github.io/immutable-js/) again.
 
 ## Testing
+We strive to a full coverage of the code base, not only by using unit, but also end to end tests before each release. Unit tests are executed by [karma](karma-runner.github.io), results are asserted by [chai](chaijs.com/api/bdd/) and you can mock / spy using [sinon](http://sinonjs.org/).
 
-TODO
+What makes a unit test good? It should the main specification, and thus be easy to understand. Your code and unit tests should also cover cases of misuse, f.e. if you expose a method `addTodo` and the method requires the first argument to be an object, and a developer or maybe even the API passes an array by accident instead, you should add a type check against the argument and throw an error in case of a miss use. 
 
 ## Redux State Structure
 
