@@ -107,6 +107,7 @@ Tests are written in Javascript DSL instead of Gherkin.
 
 #### Neos specific step definitions
 We provide some neos specific step helpers which help us testing our interface.
+The helpers `*_helper.js` files and registered in the codecept.json. 
 
 **I.focusAndEditInGuestFrame(<My Text>)**:
 Focus the guest frame and edit the first text element.
