@@ -75,10 +75,7 @@
   * dependent editors
 * must not influence existing Neos (old UI).
 * move package under Neos hood.
-
-----
 * AIM FOR ALPHA RELEASE IN JUNE!!!
-----
 
 * JS API, Extension Points
 * Backend Server Side (!!! SHARE LOAD !!! (Robert, Bastian, ....))
