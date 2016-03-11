@@ -137,7 +137,7 @@ The state is divided into "categories" to differentiate and decouple it.
 
 TODO
 
-
+For getting started, the "Mostly adequate guide to functional programming" gives you a fairly good overview with lots of examples in JS: https://drboolean.gitbooks.io/mostly-adequate-guide/content/
 
 
 ## Glossary
