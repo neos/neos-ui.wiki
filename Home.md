@@ -117,7 +117,7 @@ Focus the guest frame and edit the first text element.
 **I.seeElementInViewport(<Class/ID/Xpath>)**:
 Check if element is visible in the current viewport.
 
-    I.dontSeeElementInViewport('#neos__topBar__publishDropDown__contents');
+    I.seeElementInViewport('#neos__topBar__publishDropDown__contents');
 
 **I.dontSeeElementInViewport(<Class/ID/Xpath>)**:
 
