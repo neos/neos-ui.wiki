@@ -31,6 +31,7 @@ We embrace the usage of stateless components as much as possible with the relati
 We use [redux](http://redux.js.org/) to manage our state, and as described before we ban state from our react components. We also incorporate a bunch of packages like `redux-actions` for reducing the code you need to write for creating actions, `redux-saga` for managing complex and asynchronous actions and action collections, so called `sagas`.
 
 Sagas are our main pillar of complex, asynchronous, conditional action sequences. For example, in case of the page tree we need to cover sequences like the following example:
+
 1. UI toggle page tree item
 2. Check if the children are already loaded
 3. In case the items are already present in the state, just toggle the sub tree.
