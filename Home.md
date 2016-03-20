@@ -47,6 +47,23 @@ In our reducers we use `plow.js` which enforces immutable data and includes a bu
 
 If you don't know what a curry function is, you should read this nice interactive tutorial on [functional programming](http://reactivex.io/learnrx/). In the longer run we will also re-add [immutable.js](https://facebook.github.io/immutable-js/) again.
 
+## Host and Guest frame
+
+The application is basically split into two parts. The host frame contains the major parts of the UI, like the main navigation, page tree, inspector and so on. The guest frame handles the inline editing features and is considered to be one possible editing implementation.
+
+For communication between those two frames, there's also a *yet-to-be-finalized* API part.
+
+Both frames use Redux for state handling and React for UI rendering. Though the guest frames consists of logic with direct DOM access, called `nodeComponent`.
+
+![guest-host communication scheme](https://cloud.githubusercontent.com/assets/2522299/13904435/ea0841c8-eea0-11e5-93cf-7dd53cf26855.png)
+
+**Observer API** this is a part of the public API, that exposes certain parts of the host store, whenever relevant changes occur
+
+**UI API** A couple of public API methods that in most cases dispatch actions in the host frame
+
+**Node Component** All logic, that is attached to dom elements in the guest frame, that represent CR nodes. This is the only place where we have to address nodes with their `contextPath` *and* their `typoScriptPath`. The component does nothing more than handling the hovered and focused state of nodes. And it certainly should not do anything more than that. This is the unavoidable leak in the implementation alongside with any inline editor, since both of these require direct DOM access and we can make almost no assumptions about the DOM that gets loaded.
+
+**Central store synchronization** With Redux in the guest frame, we now have the opportunity to centralize all state and therefore also to centralize synchronization between host and guest. (All of which is happening in `Guest/Process/Synchonization.js`)
 ## Testing
 
 ### Unit-Testing
