@@ -44,9 +44,13 @@ Sagas are our main pillar of complex, asynchronous, conditional action sequences
 
 You see, this is a lot of conditional logic, which is also asynchronous since we need to fetch data from the server. For this purpose we use Sagas, which rely on [generators](https://davidwalsh.name/es6-generators) and include all of the above statements.
 
-In our reducers we use `plow.js` which enforces immutable data and includes a bunch of helper functions for working with nested object structures. This library can optionally return, and we use it pretty much everywhere, curried functions.
+## Plow JS
+
+In our reducers we use `Plow JS` which enforces immutable data and includes a bunch of helper functions for working with nested object structures. This library can optionally return, and we use it pretty much everywhere, curried functions.
 
 If you don't know what a curry function is, you should read this nice interactive tutorial on [functional programming](http://reactivex.io/learnrx/). In the longer run we will also re-add [immutable.js](https://facebook.github.io/immutable-js/) again.
+
+Further documentation on Plow JS: https://grebaldi.gitbooks.io/plow-js/content/docs/getting-started.html
 
 ## Host and Guest frame
 
