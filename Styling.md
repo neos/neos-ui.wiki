@@ -3,6 +3,8 @@ Hey!
 
 We have a few decisions to make regarding how we do the styling, so let's decide here and iterate upon this page.
 
+**Prerequisite reading**: http://glenmaddern.com/articles/css-modules
+
 # Normalize vs Reset
 Currently, we use Normalize. I would use reset.css. Saving a few lines of CSS code is less important than having a solid foundation to build upon. E.g. we just had a bug due to normalize.css removing `curosor: pointer` from buttons, relying on it was a bad idea.
 
