@@ -11,7 +11,9 @@ I think it makes sense to set font-face there, as we only use one font. Maybe `l
 
 # Block-level scope
 Currently, we use CSS modules to solve the global scope issue. With that we no longer need BEM naming to solve scope issues: all selectors within a file are local to that component.
+
 But using BEM would allow putting multiple block styles within one file. That's, in general, is not a good idea and definitely is dirty, but from practical experience that sometimes makes sense on container component level, where you need just a few minor adjustments.
+
 But I would drop BEM with pleasure if we decide so.
 
 # Styling reuse
@@ -19,6 +21,7 @@ But I would drop BEM with pleasure if we decide so.
 ## Presentational components
 
 We use presentational components as a method of styling reuse. Basically, they are our own "Bootstrap": a set of visual components that comprise our UI look and feel (buttons, dropdowns, dialogs etc). See [here](https://cloud.githubusercontent.com/assets/837032/14241740/c2109740-fa55-11e5-839c-7f48141bd8de.png) for a good overview.
+
 Components are not meant to be extended, but rather configured. E.g. Button component may have multiple variants available via a configuration option, e.g. `<Button style='brand'/>`. An escape hatch to extend styling of components would be to merge class names, but that should be used sparingly and with great feeling of shame :)
 
 Presentational components are a kind of our internal styling API, they should be carefully managed, tested, and perhaps in the future, it makes sense to put them into a separate package, to allow building apps in Neos style outside of the main UI.
@@ -35,6 +38,7 @@ CSS Modules allow another way of code reuse: to extend other CSS classes, simila
 
 # Documentation
 We could use just any fancy living styleguide, but [Storybook](https://github.com/kadirahq/react-storybook) tool is actually so much more cool.
+
 It can be used as a styleguide, and in addition, it puts each component into isolation and allows to develop it without even starting Neos, having hot reloading and all fancy things. It would help to trace unwanted coupling and bugs early on, and also provide a nice place for documentation.
 
 # Testing
