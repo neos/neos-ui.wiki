@@ -4,7 +4,7 @@ Hey!
 We have a few decisions to make regarding how we do the styling, so let's decide here and iterate upon this page.
 
 # Normalize vs Reset
-Currently, we use Normalize. I would use reset.css. Saving a few lines of CSS code is less important than having a solid foundation to build upon. E.g. we just had with normalize.css removing `curosor: pointer` from buttons, relying on it was a bad idea.
+Currently, we use Normalize. I would use reset.css. Saving a few lines of CSS code is less important than having a solid foundation to build upon. E.g. we just had a bug due to normalize.css removing `curosor: pointer` from buttons, relying on it was a bad idea.
 
 # What styles do we set on the body?
 I think it makes sense to set font-face there, as we only use one font. Maybe `line-height: 1`? Everything else should come from reset.css.
