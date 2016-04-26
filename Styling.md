@@ -33,6 +33,8 @@ Container components are not meant to be reused, and usually don't need a lot of
 
 ## CSS Modules' `@value` feature
 
+See: https://github.com/css-modules/postcss-modules-values
+
 We manage a set of constants via variables. In CSS Modules variables have to be explicitly imported, and that is very good, not global-scope SASS anymore! An example of constants we would need would be colors, spacing intervals and so on. BUT, these should not be treated like settings from SASS world. E.g. it is probably not a good idea to put `@value inspectorWidth: 300px;` into global constants file, much rather it should be defined at a component level, to ship everything related to that component in one place.
 
 But let's prefix values with `$`, not to clash with CSS namespace, i.e.: `@value $red: #c50502`
