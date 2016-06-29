@@ -1,5 +1,3 @@
-## Learning Materials
-
 ### Ground zero
 * Introductory blog post about our project: http://dimaip.github.io/2016/03/13/neos-react-redux-rewrite/
 * https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
