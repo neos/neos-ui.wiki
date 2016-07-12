@@ -62,7 +62,7 @@
 
 * !!! LESS BUGS THAN THE CURRENT VERSION, has to feel stable !!!
 * Increase Test Code Coverage!!! (+ Dev Speed)
-* Insert Node (Dmitri)
+* <s>Insert Node (Dmitri)</s>
 * Content Editing (CKeditor and guest frame) - Wilhelm
   * CKeditor customization [aloha configuration] (which styling options exist where, ...)
 * Navigation Component
@@ -74,7 +74,7 @@
   * ImageEditor
   * dependent editors
 * must not influence existing Neos (old UI).
-* move package under Neos hood.
+* <s>move package under Neos hood.</s>
 * AIM FOR ALPHA RELEASE IN JUNE!!!
 
 * JS API, Extension Points
