@@ -73,7 +73,7 @@
   * all kinds of editors
   * ImageEditor
   * dependent editors
-* must not influence existing Neos (old UI).
+* <s>must not influence existing Neos (old UI).</s>
 * <s>move package under Neos hood.</s>
 * AIM FOR ALPHA RELEASE IN JUNE!!!
 
