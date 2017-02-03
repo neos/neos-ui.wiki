@@ -1,12 +1,12 @@
-Welcome to the PackageFactory.Guevara wiki! This page hosts *developer documentation* and conventions.
+Welcome to the Neos.NeosUi wiki! This page hosts *developer documentation* and conventions.
 
 ## Getting Started
 
-Please follow the instructions in the [README](https://github.com/PackageFactory/PackageFactory.Guevara/blob/master/README.md#installation) for getting started! This documentation is mainly for developers of this package.
+Please follow the instructions in the [README](https://github.com/neos/neos-ui/blob/master/README.md#installation) for getting started! This documentation is mainly for developers of this package.
 
 ## Overall folder structure
 
-The JS frontend of this code resides in [Resources/Private/JavaScript](https://github.com/PackageFactory/PackageFactory.Guevara/tree/master/Resources/Private/JavaScript).
+The JS frontend of this code resides in [Resources/Private/JavaScript](https://github.com/neos/neos-ui/tree/master/Resources/Private/JavaScript).
 
 As this package uses a *Guest iFrame* for rendering the actual website, we have two JS contexts which communicate with each other. The "outer frame" which contains the Neos UI is called *host*, while the iFrame containing the website is called the *guest*.
 
